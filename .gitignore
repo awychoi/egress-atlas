@@ -8,6 +8,7 @@ build/
 DerivedData/
 xcuserdata/
 *.xcuserstate
+favicon.png
 
 # App build output and local captures
 macos/dist/
